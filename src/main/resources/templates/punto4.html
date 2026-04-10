@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Punto 4</title></head>
+<body>
+<h2>Punto 4 - Function&lt;Jugador, Integer&gt;</h2>
+<table border="1">
+    <tr><th>Nombre</th><th>Equipo</th><th>Goles por partido</th><th>Total Goles</th></tr>
+    <tr th:each="r : ${resultados}">
+        <td th:text="${r.nombre}"></td>
+        <td th:text="${r.equipo}"></td>
+        <td th:text="${r.goles}"></td>
+        <td th:text="${r.total}"></td>
+    </tr>
+</table>
+<br><a href="/punto5">Ir a Punto 5</a>
+</body>
+</html>

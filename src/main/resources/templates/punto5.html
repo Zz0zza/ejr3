@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Punto 5</title></head>
+<body>
+<h2>Punto 5 - verTotalGoles(Function)</h2>
+<p>El total de goles también se imprime en consola por cada jugador.</p>
+<table border="1">
+    <tr><th>Nombre</th><th>Goles por partido</th><th>Total Goles</th></tr>
+    <tr th:each="r : ${resultados}">
+        <td th:text="${r.nombre}"></td>
+        <td th:text="${r.goles}"></td>
+        <td th:text="${r.total}"></td>
+    </tr>
+</table>
+<br><a href="/punto1">Volver al inicio</a>
+</body>
+</html>

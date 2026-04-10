@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Punto 3</title></head>
+<body>
+<h2>Punto 3 - Programación Funcional</h2>
+
+<h3>Todos los jugadores:</h3>
+<table border="1">
+    <tr><th>Nombre</th><th>Equipo</th></tr>
+    <tr th:each="j : ${todosJugadores}">
+        <td th:text="${j.nombre}"></td>
+        <td th:text="${j.equipo}"></td>
+    </tr>
+    </table>
+
+    <h3>Jugadores de NACIONAL (filtro funcional):</h3>
+    <ul>
+    <li th:each="nombre : ${nombresNacional}" th:text="${nombre}"></li>
+</ul>
+<br><a href="/punto4">Ir a Punto 4</a>
+</body>
+</html>

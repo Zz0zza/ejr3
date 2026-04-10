@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Punto 1</title></head>
+<body>
+<h2>Punto 1 - Jugadores y Entrenador</h2>
+<h3>Entrenador: <span th:text="${entrenador.nombre}"></span></h3>
+<p>Equipo: <span th:text="${entrenador.equipo}"></span> | Categoría: <span th:text="${entrenador.categoria}"></span></p>
+
+<h3>Jugadores del Stack:</h3>
+<table border="1">
+    <tr><th>Nombre</th><th>Categoría</th><th>Equipo</th><th>Goles</th></tr>
+    <tr th:each="j : ${jugadores}">
+        <td th:text="${j.nombre}"></td>
+        <td th:text="${j.categoria}"></td>
+        <td th:text="${j.equipo}"></td>
+        <td th:text="${j.goles}"></td>
+    </tr>
+</table>
+<br><a href="/punto2">Ir a Punto 2</a>
+</body>
+</html>
